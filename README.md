@@ -5,7 +5,7 @@ SG 签名交易代发服务的对外文档仓库。服务端源码在私有仓�
 ## 文档
 
 - [客户开发接入文档 v2.12.0](docs/customer-integration-v2.12.0.md) · [DOCX](docs/customer-integration-v2.12.0.docx)
-- [服务器部署文档 v2.12.0](docs/deployment.md)
+- [服务器部署文档 v2.12.0](docs/deployment.md) · [DOCX](docs/deployment.docx)
 
 ## 说明
 
@@ -22,5 +22,6 @@ SG 签名交易代发服务的对外文档仓库。服务端源码在私有仓�
 └── docs/
     ├── customer-integration-v2.12.0.md
     ├── customer-integration-v2.12.0.docx
-    └── deployment.md
+    ├── deployment.md
+    └── deployment.docx
 ```

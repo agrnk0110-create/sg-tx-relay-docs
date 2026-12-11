@@ -496,7 +496,7 @@ node tools/rpc-bench.js <RPC_URL> --samples 30 --burst 50
 | 现象 | 先查 | 处理 |
 |---|---|---|
 | `curl 127.0.0.1:8900/v1/health` 失败 | `systemctl status sg-relay`、`journalctl -n 100` | 看端口占用、权限、`keys.json` 解析错误 |
-| 浏览器 502 | `ss -ltnp \| grep 8900`、Nginx error log | 服务没起、端口不对、Nginx upstream 配错 |
+| 浏览器 502 | `ss -ltnp` + `grep 8900`、Nginx error log | 服务没起、端口不对、Nginx upstream 配错 |
 | 401 | 请求头是否 `Authorization: Bearer sk_...` | token 错/被删/租户不存在；管理 token 不能当客户 token |
 | `/admin` 403 | `--admin-ip` 与出口 IP 是否一致 | 改白名单；确认 Nginx 传了 `X-Real-IP` |
 | `/admin` 打不开但健康正常 | Nginx 是否监听 443、证书是否有效 | `nginx -t`、`certbot certificates` |
